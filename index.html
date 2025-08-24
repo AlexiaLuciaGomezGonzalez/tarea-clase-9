@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>✨ Bienvenido a mi genial pagina ✨</h1>
+
+    <p><strong>🟆 Esta pagina te pedira datos personales, no te asustes, no robaremos nada :) 🟆. <br> <br> Ademas, para seguir navegando aqui, debe de contestar.No queda de otra!!.</strong></p>
+
+    <script>
+        let nombre;
+        let edad;
+        let saludo;
+
+        console.log(saludo);
+
+        nombre = prompt("¿Cual es tu nombre?");
+        edad = prompt("¿Cuantos años tenes?");
+
+
+        if (confirm("¿Desea ver un mensaje de bienvenida?")) {
+
+            if(edad <= 13 && edad>=8) {
+                alert("Hola " + nombre +", eres un niño/a.");
+                console.log ("Hola " + nombre +", eres un niño/a. Tienes "+ edad);
+                
+            }else if (edad<8){
+
+                alert("Sos muy chiquito para estar aca!");
+                console.log("Sos muy chiquito para estar aca!."+ nombre+ "Tan solo tienes "+ edad+ "!!");
+
+            }else if (edad >=13 && edad <= 17) {
+                alert("Hola"+ nombre + ", eres un adolescente.");
+                console.log ("Hola"+ nombre + ", eres un adolescente. Tienes "+ edad);
+
+            }else if (edad > 17 && edad <70) {
+                alert("Hola "+ nombre + ", eres un adulto.");
+                console.log("Hola "+ nombre + ", eres un adulto. Tienes "+ edad);
+
+            }else if (edad >= 70 && edad <=110) {
+                alert("eres un anciano, "+ nombre);
+                console.log("eres un anciano, "+ nombre+ "Tienes "+ edad);
+
+            }else if (edad = String) {
+                alert("Error, eso no es una edad!");
+            }else {
+                alert("ocurrio un error, lo sentimos, vuelva a intentarlo!");
+            }
+                
+            
+        }else{
+            alert("Has cancelado el saludo.");
+        }
+
+
+    </script>
+</body>
+</html>

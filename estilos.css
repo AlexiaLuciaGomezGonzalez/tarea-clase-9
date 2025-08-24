@@ -1,0 +1,17 @@
+body{
+    background-color: aqua;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: rgb(4, 116, 116);
+    text-decoration: underline double rgb(4, 116, 116);
+}
+
+p{
+    font-size: 23px;
+    color: rgb(14, 75, 75);
+}
